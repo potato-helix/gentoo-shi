@@ -1,0 +1,13 @@
+#TabsToolbar { display: none !important; }
+#sidebar-box #sidebar-header { display: none !important; }
+
+*{
+	border-radius: 0px !important;
+        font-family: "Iosevka Nerd Font" !important;
+}
+
+/* Hide the "Tabs x" header at the top of the Sidebery sidebar */
+#sidebar-header,
+#sidebar-panel-header {
+  display: none !important;
+}
